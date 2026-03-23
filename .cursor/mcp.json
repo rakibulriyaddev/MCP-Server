@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mymcpserver": {
+      "command": "dotnet",
+      "args": [
+        "run",
+        "--project",
+        "MyMcpServer/MyMcpServer.csproj",
+        "--no-launch-profile"
+      ],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}

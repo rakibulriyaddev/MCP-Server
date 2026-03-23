@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build outputs
+backend/bin/
+backend/obj/
+frontend/dist/
+frontend/tmp/
+frontend/out-tsc/
+
+# .NET
+*.user
+*.suo
+*.cache
+*.dll
+*.pdb
+*.exe
+*.nupkg
+*.log
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+[Bb]uild/
+.vs/
+*.vspscc
+*.vssscc
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Angular
+.angular/
+*.tsbuildinfo
+
+# IDEs
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env / secrets (optional: uncomment if you keep keys in local files)
+# backend/appsettings.Development.json
